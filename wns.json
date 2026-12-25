@@ -106,10 +106,6 @@
       "name": "YashSirilankan(ios)",
       "password": "y"
     },
-    "uid_128297": {
-      "name": "My",
-      "password": "m"
-    },
     "uid_862425": {
       "name": "1-DilDarAfridiAndroid50$",
       "password": "Dildar50$"
@@ -189,6 +185,10 @@
     "uid_154932": {
       "name": "AfridiTrader 3 device android",
       "password": "a"
+    },
+    "uid_898229": {
+      "name": "My",
+      "password": "m"
     }
   },
   "blocked": [
