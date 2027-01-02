@@ -126,10 +126,6 @@
       "name": "HulkTrader(android)",
       "password": "h"
     },
-    "uid_555343": {
-      "name": "MySamsung",
-      "password": "m"
-    },
     "uid_952374": {
       "name": "ShaheryarTrader(Android)30$",
       "password": "Android"
@@ -245,6 +241,10 @@
     "uid_918181_mxpxxnr2": {
       "name": "YashSirilanka(ios)",
       "password": "y"
+    },
+    "uid_335300": {
+      "name": "MySamsung",
+      "password": "m"
     }
   },
   "blocked": [
